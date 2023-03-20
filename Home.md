@@ -1,2 +1,3 @@
-Bahan 1
+4) Great decisions are made by a clearly accountable person.
 
+Even after receiving the feedback you need to make an informed decision, remember that you and you alone must be ready to claim responsibility for your choice. Weak leaders find it comforting to have their decisions endorsed by the people around them. They don’t want to feel exposed by making a decisive call that might prove unpopular, regardless of how necessary it might be. But when accountability is shared, it dilutes your decision and your effectiveness as the person making the call.
