@@ -7,7 +7,7 @@
 4. UTS & UAS
 
 
-**Hal lainnya : **
+**Hal lainnya :**
 1. Keterlambatan pengiriman tugas konsekuensi anda tidak mendapatkan nilai
 2. Perhatikan jadwal pengiriman tugas yang diberikan, waktu, media dan sarana pengiriman tugas
 
