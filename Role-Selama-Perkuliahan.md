@@ -3,7 +3,6 @@
 1. Absensi maksimal 75% - Dibawah 75% anda berkesempatan untuk mengulang mata kuliah ini di semester selanjutnya
 2. Tugas harap dikerjakan
 3. Sikap & etika belajar selama perkuliahan
-3. Tugas kelompok & presentasi
 4. UTS & UAS
 
 
