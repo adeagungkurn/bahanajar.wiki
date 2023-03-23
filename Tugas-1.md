@@ -3,7 +3,7 @@ Assalammualaikum, salam sejahtera untuk kita semua.
 Silahkan saudara kerjakan tugas berikut, perhatikan petunjuk pengerjaan tugas, waktu dan sarana pengiriman tugas.
 
 **Petunjuk pengerjaan :**
-1. Buat folder di PC/Laptop anda dengan nama file direktori : **Tugas1multimedia-Nim-NamaLengkap **
+1. Buat folder di PC/Laptop anda dengan nama file direktori : **Tugas1multimedia-Nim-NamaLengkap**
 2. Semua file tugas masukkan ke dalam file direktori : **Tugas1multimedia-Nim-NamaLengkap**
 3. File tugas semua wajib berbentuk PDF : Cth sebagai berikut
    - Tugasrangkumanjurnal-NIM-NamaLengkap.pdf
