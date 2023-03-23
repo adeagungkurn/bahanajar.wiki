@@ -11,7 +11,7 @@ Silahkan saudara kerjakan tugas berikut, perhatikan petunjuk pengerjaan tugas, w
 4. Semua 2 file tsb masukkan ke direktori **Tugas1multimedia-Nim-NamaLengkap**
 5. Kemudian saudara RAR folder tersebut
 6. Selanjutnya file RAR saudara kirimkan ke email berikut : agungpersada@outlook.co.id
-7. Batas waktu pengiriman terakhir 11 April 2023 Pukul 22:00 WIB
+7. Batas waktu pengiriman terakhir **11 April 2023 Pukul 22:00 WIB**
 8. Jika penamaan FILE tidak sesuai dengan arahan petunjuk serta jam pengiriman ada konsekuensi tugas saudara tidak dinilai.
 9. Selamat mengerjakan
 
